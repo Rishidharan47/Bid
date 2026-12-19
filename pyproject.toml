@@ -1,0 +1,18 @@
+[project]
+name = "tender-extract"
+description = "Extract hard mandatory requirements from UK/EU tender packs"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+    "anthropic>=2.23.0",
+    "pdfplumber>=0.11.11",
+    "pypdfium2>=5.15.2",
+    "pytesseract>=0.3.13",
+    "rapidfuzz>=4.0.1",
+]
+
+[dependency-groups]
+dev = [
+    "fpdf2>=2.9.0",
+    "pytest>=9.2.0",
+]
